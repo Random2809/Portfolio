@@ -4,7 +4,7 @@ import excel from '../assets/excel.png'
 // import figma from '../assets/figma.png'
 import html from '../assets/html.png'
 import javascript from '../assets/javascript.png'
-import linux from '../assets/linux.png'
+// import linux from '../assets/linux.png'
 // import powerbi from '../assets/powerbi.png'
 import python from '../assets/python.png'
 import vite from '../assets/vite.png'
@@ -20,13 +20,13 @@ const Skills = ({ darkMode }) => {
     // {name: 'Figma', icon: figma, level: 92, color: 'from-blue-500 to-indigo-500'},
     {name: 'HTML', icon: html, level: 79, color: 'from-green-500 to-cyan-500'},
     {name: 'JavaScript', icon: javascript, level: 70, color: 'from-amber-500 to-red-500'},
-    {name: 'Linux', icon: linux, level: 73, color: 'from-amber-500 to-blue-500'},
+    // {name: 'Linux', icon: linux, level: 73, color: 'from-amber-500 to-blue-500'},
     // {name: 'PowerBI', icon: powerbi, level: 76, color: 'from-orange-500 to-yellow-500'},
     {name: 'Python', icon: python, level: 69, color: 'from-yellow-500 to-blue-500'},
     {name: 'Vite', icon: vite, level: 80, color: 'from-violet-500 to-yellow-500'},
     {name: 'MySQL', icon: mysql, level: 74, color: 'from-violet-500 to-yellow-500'},
     {name: 'Ubuntu', icon: ubuntu, level: 85, color: 'from-violet-500 to-yellow-500'},
-    {name: 'Kali', icon: kali, level: 89, color: 'from-violet-500 to-yellow-500'},
+    {name: 'Kali Linux', icon: kali, level: 89, color: 'from-violet-500 to-yellow-500'},
   ]
     return (
         <section
