@@ -4,7 +4,7 @@ import github from '../assets/github.png'
 import whatsapp from '../assets/whatsapp.png'
 import hero from '../assets/hero.png'
 import hello from '../assets/hello.png'
-import CV from '../assets/CV.pdf'
+import Cleve_Marco_Chendikiawan_CV from '../assets/Cleve_Marco_Chendikiawan_CV.pdf'
 import { DownloadIcon, Mail } from 'lucide-react'
 
 const Hero = ({darkMode}) => {
@@ -75,7 +75,7 @@ const Hero = ({darkMode}) => {
                         data-aos='fade-up'
                         data-aos-delay='700'
                         >
-                            <a href={CV} download className='w-full sm:w-auto'>
+                            <a href={Cleve_Marco_Chendikiawan_CV} download className='w-full sm:w-auto'>
                                 <button className='w-full sm:w-auto inline-flex items-center justify-center text-white bg-linear-to-r from-orange-500 to-amber-500 boder-0 py-3 px-6 sm:px-8 hover:shadow-[0_0_40px_rgb(255,165,0,0.7)] rounded-full text-base sm:text-lg font-semibold transition-all duration-300 transform'>
                                     <DownloadIcon className='w-4 h-4 sm:h-5 sm:w-5 mr-2'/>
                                     Download CV
