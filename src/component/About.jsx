@@ -74,7 +74,7 @@ const About = ({darkMode}) => {
                             1,980+ Hours
                         </div>
                         <div className={`text-xs sm:text-sm:text-sm lg:text-base ${darkMode ? 'text-gray-300' : 'text-gray-600'}`}>
-                            Industry & Project Work
+                            Project Contribution Hours
                         </div>
                     </div>
                 </div>
